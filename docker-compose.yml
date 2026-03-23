@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    ports:
+      - "18100:18100"
+    env_file: .env
